@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Пирамида Shawarma — шаурма на углях, Камышин, Егорова 1А</title>
+<meta name="description" content="Шаурма и шашлык на углях в Камышине, пр. Егорова, 1А. Меню с ценами, бизнес-ланчи, самовывоз и доставка. Заказ к приходу по телефону +7 937 719-90-94.">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="Пирамида Shawarma — шаурма на углях, Камышин">
+<meta property="og:description" content="Меню с ценами, бизнес-ланчи от 330 ₽, самовывоз и доставка. Егорова, 1А. 8:00–21:00.">
+<meta property="og:image" content="./img/lunch-clean.webp">
+<style>
+@font-face{font-family:'Golos';font-weight:400 600;font-display:swap;src:url('./fonts/golos-cyr.woff2') format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Golos';font-weight:400 600;font-display:swap;src:url('./fonts/golos-lat.woff2') format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2116,U+2122,U+2191,U+2193,U+2212}
+@font-face{font-family:'Oswald';font-weight:500 700;font-display:swap;src:url('./fonts/oswald-cyr.woff2') format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Oswald';font-weight:500 700;font-display:swap;src:url('./fonts/oswald-lat.woff2') format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212}
+
+:root{
+  --black:#0e0d0c;
+  --black-2:#171513;
+  --white:#f6f2ea;
+  --muted:#a49c92;
+  --grey:#8f8880;
+  --yellow:#ffd21f;
+  --line:rgba(246,242,234,.16);
+  --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px; --s7:48px; --s8:64px; --s9:96px;
+  --r:2px;
+  --ease:cubic-bezier(.2,.6,.2,1);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--white);font:400 17px/1.55 'Golos',system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--yellow);outline-offset:3px}
+.wrap{max-width:1440px;margin:0 auto;padding:0 clamp(16px,4vw,56px)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ---------- hero ---------- */
+.poster{position:relative;display:grid;grid-template-columns:minmax(0,1fr) clamp(260px,33vw,470px);gap:clamp(16px,3vw,36px);align-items:start;padding:clamp(18px,2.6vw,34px) 0 clamp(12px,1.6vw,20px)}
+
+/* fixed vertical rail: logo, address and short facts, distributed to the full viewport height */
+.railbar{position:fixed;left:0;top:0;bottom:0;width:92px;z-index:30;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:22px 0 24px;background:var(--black);border-right:1px solid var(--line)}
+.railbar .mark{width:44px;height:44px;flex:none}
+.railbar .mark svg{width:100%;height:100%;display:block}
+.railbar .v{writing-mode:vertical-rl;transform:rotate(180deg);font-family:'Oswald';font-weight:600;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--grey);white-space:nowrap;text-align:center;transition:color .2s var(--ease)}
+.railbar .v b{font-weight:700;color:var(--white);letter-spacing:.2em}
+.railbar .v.y{color:var(--yellow)}
+.railbar .v:hover{color:var(--white)}
+.railbar .dash{display:none}
+.railbar .dot{width:5px;height:5px;border-radius:50%;background:var(--yellow);flex:none}
+.railbar .up{font-family:'Oswald';font-weight:600;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--grey);display:flex;flex-direction:column;align-items:center;gap:6px}
+.railbar .up:hover{color:var(--yellow)}
+.mobile-bar{display:none}
+@media(max-width:1000px){
+  .mobile-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);font-family:'Oswald';font-weight:600;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--grey);white-space:nowrap}
+  .mobile-bar b{color:var(--white);font-weight:600}
+  .mobile-bar a{color:var(--yellow)}
+}
+@media(min-width:1001px){body{padding-left:92px}}
+@media(max-height:820px){.railbar .opt{display:none}}
+h1{font-family:'Oswald';font-weight:700;text-transform:uppercase;line-height:.86;letter-spacing:-.02em;font-size:clamp(52px,10.6vw,156px)}
+h1 .out{color:transparent;-webkit-text-stroke:2px var(--white)}
+h1 .y{color:var(--yellow)}
+.tagline{display:flex;align-items:center;gap:var(--s3);margin-top:clamp(14px,2vw,22px);font-size:clamp(15px,1.3vw,18px);color:#cfc8bf;max-width:44ch}
+.tagline::before{content:"";width:44px;height:2px;background:var(--yellow);flex:none}
+.band{margin-top:clamp(18px,2.6vw,30px);background:var(--yellow);color:#161310;padding:12px clamp(14px,2vw,22px);display:flex;gap:clamp(14px,3vw,40px);flex-wrap:wrap;font-family:'Oswald';font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:clamp(13px,1.2vw,16px)}
+.band span{display:flex;gap:var(--s2);align-items:baseline}
+.band i{font-style:normal;opacity:.55;font-weight:500}
+.band .rate{display:none}
+.prices{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);margin-top:clamp(18px,2.6vw,30px)}
+.prices div{background:var(--black);padding:var(--s4) var(--s3) 18px}
+.prices span{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--grey)}
+.prices b{display:block;font-family:'Oswald';font-weight:600;font-size:clamp(22px,2.6vw,34px);margin-top:var(--s2)}
+.prices b small{font-size:.5em;font-weight:500;color:var(--grey)}
+.act{display:flex;align-items:center;gap:var(--s5);flex-wrap:wrap;margin-top:clamp(20px,3vw,30px)}
+.big{font-family:'Oswald';font-weight:700;font-size:clamp(20px,2.2vw,28px);text-transform:uppercase;letter-spacing:.02em;border-bottom:3px solid var(--yellow);padding-bottom:var(--s1);transition:color .2s var(--ease)}
+.big:hover{color:var(--yellow)}
+.call{font-size:14px;color:var(--grey)}
+.call b{display:block;color:var(--white);font-family:'Oswald';font-weight:600;font-size:19px;letter-spacing:.04em}
+.frame{position:relative}
+.frame img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:58% 50%}
+.frame .cap{position:absolute;left:0;bottom:0;background:var(--yellow);color:#161310;font-family:'Oswald';font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:8px 12px}
+.frame .score{position:absolute;right:0;bottom:0;background:var(--black);border-left:1px solid var(--line);border-top:1px solid var(--line);padding:10px 14px;text-align:right}
+.frame .score b{font-family:'Oswald';font-weight:700;font-size:30px;line-height:1;display:block}
+.frame .score span{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--grey)}
+.mobile-shot{display:none;position:relative;margin-top:20px}
+.mobile-shot img{width:100%;height:auto;aspect-ratio:4/5;max-height:56vh;object-fit:cover;object-position:54% 32%}
+.mobile-shot .cap{position:absolute;left:0;bottom:0;background:var(--yellow);color:#161310;font-family:'Oswald';font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:8px 12px}
+.mobile-shot .score{position:absolute;right:0;bottom:0;background:var(--black);border-left:1px solid var(--line);border-top:1px solid var(--line);padding:8px 12px;text-align:right}
+.mobile-shot .score b{font-family:'Oswald';font-weight:700;font-size:26px;line-height:1;display:block}
+.mobile-shot .score span{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--grey)}
+
+/* ---------- shared section chrome ---------- */
+section{padding:clamp(40px,6vw,88px) 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:var(--s5);flex-wrap:wrap;border-top:1px solid var(--line);padding-top:var(--s4);margin-bottom:clamp(22px,3vw,38px)}
+.kicker{font-family:'Oswald';font-weight:600;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--yellow);display:flex;align-items:center;gap:var(--s3)}
+.kicker::before{content:"";width:28px;height:2px;background:var(--yellow)}
+h2{font-family:'Oswald';font-weight:700;text-transform:uppercase;line-height:.95;letter-spacing:-.01em;font-size:clamp(30px,4.4vw,58px);margin-top:var(--s3)}
+.sec-note{font-size:14px;color:var(--grey);max-width:38ch}
+
+/* ---------- menu ---------- */
+.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,56px)}
+.menu-col h3{font-family:'Oswald';font-weight:600;font-size:15px;letter-spacing:.16em;text-transform:uppercase;color:var(--yellow);border-bottom:1px solid var(--line);padding-bottom:var(--s2);margin-bottom:var(--s2)}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:var(--s4);align-items:baseline;padding:9px 0;border-bottom:1px dotted rgba(246,242,234,.14)}
+.item .n{min-width:0}
+.item .n small{display:block;color:var(--muted);font-size:13px;line-height:1.4}
+.item b{font-family:'Oswald';font-weight:600;font-size:20px;white-space:nowrap}
+.menu-foot{margin-top:var(--s5);display:flex;gap:var(--s5);flex-wrap:wrap;align-items:center;justify-content:space-between;font-size:13px;color:var(--grey)}
+
+/* ---------- lunches ---------- */
+.lunches{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.6vw,18px)}
+.lcard{background:var(--black-2);border:1px solid var(--line);display:flex;flex-direction:column}
+.lcard img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 78%}
+.lcard .txt{padding:var(--s4)}
+.lcard b{display:block;font-family:'Oswald';font-weight:600;font-size:17px;text-transform:uppercase;letter-spacing:.03em}
+.lcard .p{font-family:'Oswald';font-weight:700;font-size:26px;color:var(--yellow);margin-top:var(--s2)}
+.lcard small{color:var(--grey);font-size:12.5px;display:block;margin-top:var(--s1)}
+
+/* ---------- how to get ---------- */
+.get{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,64px);align-items:start}
+.get--center{align-items:center}
+.get-left h2{margin-top:var(--s3);margin-bottom:clamp(18px,2.6vw,30px)}
+.rule{border-top:1px solid var(--line);margin-bottom:clamp(22px,3vw,38px)}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:var(--s5)}
+.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:var(--s4);align-items:start;border-top:1px solid var(--line);padding-top:var(--s4)}
+.steps b{font-family:'Oswald';font-weight:700;font-size:20px;color:var(--yellow);line-height:1.6}
+.steps p{color:#cfc8bf;font-size:15.5px;margin-top:var(--s1)}
+.steps .t{font-family:'Oswald';font-weight:600;font-size:19px;text-transform:uppercase;letter-spacing:.03em}
+.get-photo{position:relative}
+.get-photo img{width:100%;height:auto;aspect-ratio:5/6;object-fit:cover}
+.get-photo .cap{position:absolute;left:0;bottom:0;background:var(--black);border-top:1px solid var(--line);border-right:1px solid var(--line);color:var(--muted);font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:8px 12px}
+
+/* ---------- reviews ---------- */
+.rev-top{display:flex;align-items:baseline;gap:var(--s5);flex-wrap:wrap;margin-bottom:var(--s5)}
+.rev-top .num{font-family:'Oswald';font-weight:700;font-size:clamp(48px,6vw,84px);line-height:.9;color:var(--yellow)}
+.rev-top p{color:var(--muted);font-size:15px;max-width:34ch}
+.reviews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,24px)}
+.review{border:1px solid var(--line);padding:var(--s5);background:var(--black-2)}
+.review p{font-size:15.5px;color:#e3dcd2}
+.review footer{margin-top:var(--s4);font-size:13px;color:var(--grey)}
+.review footer b{color:var(--white);font-weight:600;display:block;font-size:14px}
+
+/* ---------- contacts ---------- */
+.contacts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+.cblock{display:grid;gap:var(--s4)}
+.crow{display:grid;grid-template-columns:110px minmax(0,1fr);gap:var(--s4);border-top:1px solid var(--line);padding-top:var(--s3);font-size:16px}
+.crow dt{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--grey);padding-top:2px}
+.crow dd{font-size:17px}
+.crow dd a{border-bottom:1px solid var(--yellow)}
+.cta-box{background:var(--black-2);border:1px solid var(--line);padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.cta-box h3{font-family:'Oswald';font-weight:700;font-size:clamp(22px,2.6vw,32px);text-transform:uppercase;line-height:1}
+.cta-box p{color:var(--muted);font-size:15px;margin-top:var(--s3);max-width:32ch}
+.cta-box .btn{display:inline-block;background:var(--yellow);color:#161310;font-weight:600;font-size:17px;padding:16px 26px;margin-top:var(--s5);border-radius:var(--r)}
+.cta-box .btn:hover{background:#ffe14d}
+.cta-box .wa{display:inline-block;margin-top:var(--s4);font-size:14px;color:var(--muted);border-bottom:1px solid var(--line)}
+
+footer.site{border-top:1px solid var(--line);padding:var(--s6) 0 var(--s7);display:flex;justify-content:space-between;gap:var(--s4);flex-wrap:wrap;font-size:13px;color:var(--grey)}
+footer.site b{color:var(--white);font-weight:600}
+
+@media(min-width:1001px){.frame{margin-right:calc(-1 * clamp(16px,4vw,56px))}}
+
+@media(max-width:1000px){
+  .poster{grid-template-columns:1fr;gap:var(--s5)}
+  .railbar{display:none}
+  .frame{display:none}
+  .mobile-shot{display:block}
+  .prices{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .menu-grid,.get,.contacts{grid-template-columns:1fr}
+  .lunches{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .reviews{grid-template-columns:1fr}
+  h1{font-size:clamp(44px,13.2vw,90px);margin-top:10px}
+  .crow{grid-template-columns:1fr;gap:2px}
+}
+@media(max-width:560px){
+  .mobile-shot .score{display:none}
+  .band .rate{display:flex}
+}
+@media(max-width:520px){
+  .prices b{font-size:24px}
+  .lunches{grid-template-columns:1fr}
+  .lcard{flex-direction:row;align-items:stretch}
+  .lcard img{width:44%;aspect-ratio:1/1;object-fit:cover}
+  .lcard .txt{padding:var(--s4)}
+  .lcard .p{font-size:22px;margin-top:2px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<aside class="railbar" aria-label="Адрес, часы и телефон">
+  <a class="mark" href="#top" aria-label="Пирамида Shawarma, наверх">
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <path d="M50 6 96 90H4Z" fill="none" stroke="#f6f2ea" stroke-width="6"/>
+      <circle cx="50" cy="58" r="17" fill="none" stroke="#f6f2ea" stroke-width="5"/>
+      <path d="M42 50h16l-8 16Z" fill="#ffd21f"/>
+    </svg>
+  </a>
+  <div class="v">Егорова 1А</div>
+  <div class="v"><b>8:00–21:00</b></div>
+  <div class="v opt">доставка<br>9:00–20:30</div>
+  <div class="v opt">4,6 · 213</div>
+  <a class="v y" href="tel:+79377199094">8 937 719-90-94</a>
+  <a class="up" href="#top" aria-label="Наверх"><span aria-hidden="true">↑</span>наверх</a>
+</aside>
+
+<div class="wrap" id="top">
+  <div class="mobile-bar">
+    <span><b>Камышин</b> · Егорова 1А</span>
+    <span>8:00–21:00</span>
+  </div>
+
+  <header class="poster">
+    <div>
+      <h1><span class="out">Пирамида</span><br><span class="y">Shawarma</span></h1>
+      <p class="tagline">Шашлычная и шаурмичная на углях. Закажите к приходу — заберёте горячим.</p>
+
+      <div class="mobile-shot">
+        <img src="./img/lunch-clean.webp" alt="Бизнес-ланч Пирамида Shawarma: шашлык из свиной шеи, гарнир, овощи и соусы" width="900" height="1125">
+        <div class="score"><b>4,6</b><span>213 оценок<br>Яндекс Карты</span></div>
+        <div class="cap">Бизнес-ланч, новое в меню</div>
+      </div>
+
+      <div class="band">
+        <span><i>Часы</i> 8:00–21:00</span>
+        <span><i>Доставка</i> 9:00–20:30</span>
+        <span><i>Чек</i> 150–300 ₽</span>
+        <span class="rate"><i>Яндекс</i> 4,6 · 213 оценок</span>
+      </div>
+
+      <div class="prices">
+        <div><span>Шаурма</span><b>120–250 <small>₽</small></b></div>
+        <div><span>Люля-кебаб</span><b>150 <small>₽</small></b></div>
+        <div><span>Шашлык</span><b>85–180 <small>₽</small></b></div>
+        <div><span>Бизнес-ланч</span><b>330–550 <small>₽</small></b></div>
+      </div>
+
+      <div class="act">
+        <a class="big" href="tel:+79377199094">Заказать к приходу</a>
+        <a class="call" href="tel:+79377199094">Звонок и WhatsApp<b>+7 937 719-90-94</b></a>
+      </div>
+    </div>
+
+    <div class="frame">
+      <img src="./img/lunch-clean.webp" alt="Бизнес-ланч Пирамида Shawarma: шашлык из свиной шеи, гарнир, овощи и соусы" width="900" height="1125" fetchpriority="high">
+      <div class="score"><b>4,6</b><span>213 оценок<br>Яндекс Карты</span></div>
+      <div class="cap">Бизнес-ланч, новое в меню</div>
+    </div>
+  </header>
+
+  <section id="menu">
+    <div class="sec-head">
+      <div>
+        <p class="kicker">Меню</p>
+        <h2>Что готовим</h2>
+      </div>
+    </div>
+
+    <div class="menu-grid">
+      <div class="menu-col">
+        <h3>Шаурма и мясо</h3>
+        <div class="item"><span class="n">Шаурма со свининой</span><b>120 ₽</b></div>
+        <div class="item"><span class="n">Шаурма с курицей <small>лаваш, овощи, соус</small></span><b>190 ₽</b></div>
+        <div class="item"><span class="n">Шаурма двойная</span><b>250 ₽</b></div>
+        <div class="item"><span class="n">Люля-кебаб <small>в тарелке / в лаваше</small></span><b>150 / 180 ₽</b></div>
+        <div class="item"><span class="n">Шашлык из свинины <small>в тарелке / в лаваше</small></span><b>160 / 180 ₽</b></div>
+        <div class="item"><span class="n">Шашлык из курицы <small>в тарелке / в лаваше</small></span><b>85 / 140 ₽</b></div>
+      </div>
+
+      <div class="menu-col">
+        <h3>Фастфуд и выпечка</h3>
+        <div class="item"><span class="n">Дёнер</span><b>190 ₽</b></div>
+        <div class="item"><span class="n">Хот-дог / френч-дог</span><b>110 / 120 ₽</b></div>
+        <div class="item"><span class="n">Гамбургер / чизбургер</span><b>230 / 175 ₽</b></div>
+        <div class="item"><span class="n">Наггетсы / крылышки</span><b>125 / 95 ₽</b></div>
+        <div class="item"><span class="n">Картофель фри / по-деревенски</span><b>110 ₽</b></div>
+        <div class="item"><span class="n">Пирожок <small>картошка, капуста, яблоко</small></span><b>35 ₽</b></div>
+        <div class="item"><span class="n">Беляш / сосиска в тесте</span><b>70 / 40 ₽</b></div>
+        <div class="item"><span class="n">Самса <small>мясо 105 ₽, с яйцом и луком 45 ₽</small></span><b>от 45 ₽</b></div>
+        <div class="item"><span class="n">Курник / чиабатта</span><b>90 / 180 ₽</b></div>
+      </div>
+    </div>
+
+    <div class="menu-foot">
+      <a href="tel:+79377199094">Спросить и заказать: +7 937 719-90-94</a>
+    </div>
+  </section>
+
+  <section id="lunches">
+    <div class="sec-head">
+      <div>
+        <p class="kicker">Бизнес-ланчи</p>
+        <h2>Обед с мангала</h2>
+      </div>
+    </div>
+
+    <div class="lunches">
+      <article class="lcard">
+        <img src="./img/lunch-plate.webp" alt="Бизнес-ланч: шаурма в тарелке" loading="lazy">
+        <div class="txt"><b>Шаурма в тарелке</b><span class="p">330 ₽</span><small>мясо, овощи, соусы</small></div>
+      </article>
+      <article class="lcard">
+        <img src="./img/lunch-lula.webp" alt="Бизнес-ланч: люля-кебаб с овощами" loading="lazy">
+        <div class="txt"><b>Люля-кебаб</b><span class="p">350 ₽</span><small>на мангале, с гарниром</small></div>
+      </article>
+      <article class="lcard">
+        <img src="./img/lunch-chicken.webp" alt="Бизнес-ланч: шашлык из куриной грудки" loading="lazy">
+        <div class="txt"><b>Шашлык, куриная грудка</b><span class="p">450 ₽</span><small>филе на углях</small></div>
+      </article>
+      <article class="lcard">
+        <img src="./img/lunch-clean.webp" alt="Бизнес-ланч: шашлык из свиной шеи" loading="lazy">
+        <div class="txt"><b>Шашлык, свиная шея</b><span class="p">550 ₽</span><small>самый сытный ланч</small></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="order">
+    <div class="rule" aria-hidden="true"></div>
+
+    <div class="get get--center">
+      <div class="get-left">
+        <p class="kicker">Как забрать</p>
+        <h2>Заказ к приходу</h2>
+
+        <ol class="steps">
+        <li><b>01</b><div><span class="t">Позвоните или напишите</span><p>+7 937 719-90-94, звонок или WhatsApp. Скажите, что и к какому времени нужно.</p></div></li>
+        <li><b>02</b><div><span class="t">Подтвердим и соберём</span><p>Если чего-то нет — скажем сразу, заменим на равное по цене.</p></div></li>
+        <li><b>03</b><div><span class="t">Заберите на Егорова, 1А</span><p>Рядом с «Магнит Косметик». Ежедневно с 8:00 до 21:00.</p></div></li>
+        <li><b>04</b><div><span class="t">Или доставка</span><p>С 9:00 до 20:30 по Камышину. Адрес и время подтверждаем в переписке.</p></div></li>
+        </ol>
+      </div>
+
+      <div class="get-photo">
+        <img src="./img/sign-night.webp" alt="Вывеска Пирамида Shawarma на фасаде, пр. Егорова, 1А" loading="lazy">
+        <div class="cap">Егорова, 1А</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="sec-head">
+      <div>
+        <p class="kicker">Отзывы</p>
+        <h2>Что говорят гости</h2>
+      </div>
+      <a class="sec-note" href="https://yandex.ru/maps/org/piramida_shawarma/167401179071/reviews/" rel="noopener nofollow">90 отзывов на Яндекс Картах →</a>
+    </div>
+
+    <div class="rev-top">
+      <span class="num">4,6</span>
+      <p>213 оценок на Яндекс Картах. Еда — 78% положительных, мясо — 76%, шаверма — 71%.</p>
+    </div>
+
+    <div class="reviews">
+      <blockquote class="review">
+        <p>«Как всегда большая и вкусная шаурма вне зависимости от смены. Сегодня брала у новенького парня и разницы не увидела. Молодцы ребята, стараются!»</p>
+        <footer><b>Ирина Андрианова</b>26 ноября, Яндекс Карты</footer>
+      </blockquote>
+      <blockquote class="review">
+        <p>«Разнообразный выбор выпечки и шашлыка. Пирожки настолько вкусные, что разбирают очень быстро, мои любимые с яйцом и луком. Курица гриль и шашлык прям рекомендую»</p>
+        <footer><b>Николай</b>11 ноября, Яндекс Карты</footer>
+      </blockquote>
+      <blockquote class="review">
+        <p>«Самая вкусная шаурма — на Ленина именно здесь, в пирамиде. Была очередь, но позитивные ребята быстро со всем справились»</p>
+        <footer><b>Алина Мантуленко</b>7 октября, Яндекс Карты</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <section id="contacts">
+    <div class="sec-head">
+      <div>
+        <p class="kicker">Контакты</p>
+        <h2>Егорова, 1А</h2>
+      </div>
+      <a class="sec-note" href="https://yandex.ru/maps/org/167401179071" rel="noopener nofollow">Открыть в Яндекс Картах →</a>
+    </div>
+
+    <div class="contacts">
+      <dl class="cblock">
+        <div class="crow"><dt>Адрес</dt><dd>Камышин, пр. Егорова, 1А — рядом с «Магнит Косметик»</dd></div>
+        <div class="crow"><dt>Часы</dt><dd>Ежедневно 8:00–21:00</dd></div>
+        <div class="crow"><dt>Доставка</dt><dd>9:00–20:30 по Камышину</dd></div>
+        <div class="crow"><dt>Телефон</dt><dd><a href="tel:+79377199094">+7 937 719-90-94</a></dd></div>
+        <div class="crow"><dt>WhatsApp</dt><dd><a href="https://wa.me/79377199094" rel="noopener nofollow">Написать в WhatsApp</a></dd></div>
+        <div class="crow"><dt>ВКонтакте</dt><dd><a href="https://vk.com/piramida_shawarma" rel="noopener nofollow">vk.com/piramida_shawarma</a></dd></div>
+        <div class="crow"><dt>Маршрут</dt><dd><a href="https://yandex.ru/maps/?rtext=~50.102340,45.424289&rtt=auto" rel="noopener nofollow">Построить в Яндекс Картах</a></dd></div>
+      </dl>
+
+      <div class="cta-box">
+        <h3>Заказать к приходу</h3>
+        <p>Скажите время — соберём заказ к вашему приходу. Звонок или WhatsApp, ежедневно с 8:00 до 21:00.</p>
+        <a class="btn" href="tel:+79377199094">+7 937 719-90-94</a>
+        <a class="wa" href="https://wa.me/79377199094" rel="noopener nofollow">или написать в WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site">
+    <span><b>Пирамида Shawarma</b> · Камышин, пр. Егорова, 1А · 8:00–21:00</span>
+    <span>Демонстрационный макет. Не официальный сайт заведения.</span>
+  </footer>
+</div>
+</body>
+</html>
